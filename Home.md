@@ -14,7 +14,7 @@ Welcome to the Markdown-Excercise wiki!
 
     > 인용하기는 탭하고 '>'
 
-$수식은 양옆으로 달러. ax + b = c$
+$ax + b = c$
 
 ```코드는 코드 앞뒤로 물결 밑에거 세개```
 
