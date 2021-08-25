@@ -12,7 +12,7 @@ Welcome to the Markdown-Excercise wiki!
 1. 번호 매기기는 숫자+점(.)
 2. 번호 매기기 2번
 
-tab > 인용하기는 'tab >'
+tab > 인용하기
 
 $수식은 양옆으로 달러. ax + b = c$
 
