@@ -14,7 +14,7 @@ Welcome to the Markdown-Excercise wiki!
 
     > 인용하기는 탭하고 '>'
 
-$$ax+b = c$$
+$x = {-b /pm / sqrt{b^2-4ac} /over 2a}$
 
 ```코드는 코드 앞뒤로 물결 밑에거 세개```
 
