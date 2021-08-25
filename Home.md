@@ -16,6 +16,8 @@ Welcome to the Markdown-Excercise wiki!
 
 $x = {-b /pm / sqrt{b^2-4ac} /over 2a}$
 
+$x = {-b \pm \sqrt{b^2-4ac} \over 2a}$
+
 ```코드는 코드 앞뒤로 물결 밑에거 세개```
 
 [링크 생성은 대괄호 안에 링크이름, 괄호 안에 링크주소](https://blog.naver.com/gdamy/222045816179)
