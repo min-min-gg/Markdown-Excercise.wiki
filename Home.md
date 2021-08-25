@@ -14,8 +14,7 @@ Welcome to the Markdown-Excercise wiki!
 
     > 인용하기는 탭하고 '>'
 
-$ax+b = c$
-$ a^2 + b^2 = c^2 $
+$$ax+b = c$$
 
 ```코드는 코드 앞뒤로 물결 밑에거 세개```
 
